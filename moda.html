@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Fotográfico · Moda & Editorial</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#C79A6B',
+                        brandBlack: '#111111',
+                        brandGray: '#F4F1EA',
+                        brandText: '#2c2c2c',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body { background-color: #F4F1EA; color: #2c2c2c; }
+    </style>
+</head>
+<body class="antialiased font-sans">
+
+    <!-- HEADER INTERNO -->
+    <header class="w-full bg-white shadow-sm py-4 px-8 flex justify-between items-center fixed top-0 z-50">
+        <a href="index.html" class="logo font-serif text-brandBlack font-bold text-xl tracking-tighter">
+            FOTO ESTUDIO
+        </a>
+        <nav class="hidden sm:flex items-center gap-6">
+            <a href="index.html#catalogo" class="text-xs font-bold uppercase tracking-widest text-brandText hover:text-gold transition-colors">Volver al Catálogo</a>
+        </nav>
+    </header>
+
+    <!-- HERO DE LA SECCIÓN -->
+    <section class="pt-32 pb-16 px-6 text-center max-w-4xl mx-auto">
+        <span class="block text-sm font-bold text-gold uppercase tracking-[0.15em] mb-4">Vanguardia</span>
+        <h1 class="font-serif text-4xl md:text-6xl font-bold text-brandBlack mb-6">Moda & Editorial</h1>
+        <p class="text-lg text-gray-600 mb-10 leading-relaxed font-serif italic">Estilo impecable que trasciende el papel. Fotografía diseñada para marcas, campañas y portafolios profesionales.</p>
+        <div class="w-16 h-0.5 bg-gold mx-auto"></div>
+    </section>
+
+    <!-- GALERÍA / EJEMPLO DE CONTENIDO -->
+    <section class="px-6 md:px-12 max-w-[1240px] mx-auto pb-24">
+        <!-- Layout asimétrico para editorial -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+            <div class="aspect-[4/5] bg-gray-200 col-span-1 border border-gray-300">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover">
+            </div>
+            <div class="grid grid-rows-2 gap-8">
+                <div class="bg-gray-200">
+                     <img src="https://images.unsplash.com/photo-1550614000-4b95d4669830?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover">
+                </div>
+                <div class="bg-gray-200">
+                     <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-16">
+            <a href="index.html#contacto" class="inline-block border border-gold text-gold font-semibold text-xs tracking-widest uppercase px-8 py-4 hover:bg-gold hover:text-white transition-colors">
+                Ver Proyectos Completos
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brandBlack text-white py-12 text-center text-sm text-gray-400">
+        <p>&copy; 2026 Estudio Fotográfico.</p>
+    </footer>
+
+</body>
+</html>
